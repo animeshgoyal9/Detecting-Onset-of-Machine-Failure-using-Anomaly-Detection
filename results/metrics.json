@@ -1,0 +1,159 @@
+{
+  "points": 22683,
+  "train_points": 1762,
+  "windows": [
+    [
+      "2013-12-10 06:25",
+      "2013-12-12 05:35"
+    ],
+    [
+      "2013-12-15 17:50",
+      "2013-12-17 17:00"
+    ],
+    [
+      "2014-01-27 14:20",
+      "2014-01-29 13:30"
+    ],
+    [
+      "2014-02-07 14:55",
+      "2014-02-09 14:05"
+    ]
+  ],
+  "results": [
+    {
+      "detector": "EWMA residual |z|>3",
+      "windows_detected": "3/4",
+      "false_alarms_per_day": 6.02,
+      "per_window": [
+        {
+          "window": "2013-12-10 06:25 \u2192 2013-12-12 05:35",
+          "detected": true,
+          "first_alarm_delay_h": 16.5
+        },
+        {
+          "window": "2013-12-15 17:50 \u2192 2013-12-17 17:00",
+          "detected": true,
+          "first_alarm_delay_h": 4.83
+        },
+        {
+          "window": "2014-01-27 14:20 \u2192 2014-01-29 13:30",
+          "detected": false,
+          "first_alarm_delay_h": null
+        },
+        {
+          "window": "2014-02-07 14:55 \u2192 2014-02-09 14:05",
+          "detected": true,
+          "first_alarm_delay_h": 45.08
+        }
+      ]
+    },
+    {
+      "detector": "EWMA residual |z|>4",
+      "windows_detected": "3/4",
+      "false_alarms_per_day": 1.22,
+      "per_window": [
+        {
+          "window": "2013-12-10 06:25 \u2192 2013-12-12 05:35",
+          "detected": true,
+          "first_alarm_delay_h": 22.67
+        },
+        {
+          "window": "2013-12-15 17:50 \u2192 2013-12-17 17:00",
+          "detected": true,
+          "first_alarm_delay_h": 22.42
+        },
+        {
+          "window": "2014-01-27 14:20 \u2192 2014-01-29 13:30",
+          "detected": false,
+          "first_alarm_delay_h": null
+        },
+        {
+          "window": "2014-02-07 14:55 \u2192 2014-02-09 14:05",
+          "detected": true,
+          "first_alarm_delay_h": 45.17
+        }
+      ]
+    },
+    {
+      "detector": "EWMA residual |z|>5",
+      "windows_detected": "2/4",
+      "false_alarms_per_day": 0.55,
+      "per_window": [
+        {
+          "window": "2013-12-10 06:25 \u2192 2013-12-12 05:35",
+          "detected": false,
+          "first_alarm_delay_h": null
+        },
+        {
+          "window": "2013-12-15 17:50 \u2192 2013-12-17 17:00",
+          "detected": true,
+          "first_alarm_delay_h": 22.92
+        },
+        {
+          "window": "2014-01-27 14:20 \u2192 2014-01-29 13:30",
+          "detected": false,
+          "first_alarm_delay_h": null
+        },
+        {
+          "window": "2014-02-07 14:55 \u2192 2014-02-09 14:05",
+          "detected": true,
+          "first_alarm_delay_h": 45.25
+        }
+      ]
+    },
+    {
+      "detector": "Isolation Forest",
+      "windows_detected": "4/4",
+      "false_alarms_per_day": 2.84,
+      "per_window": [
+        {
+          "window": "2013-12-10 06:25 \u2192 2013-12-12 05:35",
+          "detected": true,
+          "first_alarm_delay_h": 16.0
+        },
+        {
+          "window": "2013-12-15 17:50 \u2192 2013-12-17 17:00",
+          "detected": true,
+          "first_alarm_delay_h": 2.75
+        },
+        {
+          "window": "2014-01-27 14:20 \u2192 2014-01-29 13:30",
+          "detected": true,
+          "first_alarm_delay_h": 29.33
+        },
+        {
+          "window": "2014-02-07 14:55 \u2192 2014-02-09 14:05",
+          "detected": true,
+          "first_alarm_delay_h": 5.92
+        }
+      ]
+    },
+    {
+      "detector": "EWMA z>4 OR Isolation Forest",
+      "windows_detected": "4/4",
+      "false_alarms_per_day": 3.87,
+      "per_window": [
+        {
+          "window": "2013-12-10 06:25 \u2192 2013-12-12 05:35",
+          "detected": true,
+          "first_alarm_delay_h": 16.0
+        },
+        {
+          "window": "2013-12-15 17:50 \u2192 2013-12-17 17:00",
+          "detected": true,
+          "first_alarm_delay_h": 2.75
+        },
+        {
+          "window": "2014-01-27 14:20 \u2192 2014-01-29 13:30",
+          "detected": true,
+          "first_alarm_delay_h": 29.33
+        },
+        {
+          "window": "2014-02-07 14:55 \u2192 2014-02-09 14:05",
+          "detected": true,
+          "first_alarm_delay_h": 5.92
+        }
+      ]
+    }
+  ]
+}
